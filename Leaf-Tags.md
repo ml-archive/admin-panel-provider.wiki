@@ -1,6 +1,6 @@
 ## Contents
 1. [Forms](#forms)
-2. [AdminLTE Components](#components)
+2. [AdminLTE Components](#adminlte-components)
 3. [Extensions](#extensions)
 
 ## Forms
