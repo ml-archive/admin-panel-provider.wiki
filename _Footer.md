@@ -1,1 +1,1 @@
-Admin Panel 0.0.0
+Lasted updated for `Admin Panel 0.0.0`
