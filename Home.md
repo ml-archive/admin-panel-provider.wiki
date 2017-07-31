@@ -6,5 +6,6 @@
 ## Installation
 
 ## Configuration
+### Themes
 
 ## Contributions
