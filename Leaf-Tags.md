@@ -88,19 +88,20 @@ Creates a [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) textarea form input g
 
 ## AdminLTE Components
 
-### `box`
+### `box(title, boxColor)`
+Creates an AdminLTE box.
 
-### `box:open`
+### `solidbox(title, boxColor)`
 
-### `box:close`
+### `infobox(title, boxColor)`
 
-### `box:body`
+### `box:open(title, boxType?, boxColor?)`
 
-### `box:footer`
+### `box:close()`
 
-### `infobox`
+### `box:body() { <body> }`
 
-### `solidbox`
+### `box:footer() { <body> }`
 
 ### `menu:toggle`
 
@@ -108,6 +109,6 @@ Creates a [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) textarea form input g
 
 ## Extensions
 
-### `active`
+### `allow(requiredRole, role)`
 
 ### `ifNotEmpty`
