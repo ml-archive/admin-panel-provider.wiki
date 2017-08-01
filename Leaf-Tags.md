@@ -111,4 +111,4 @@ Creates an AdminLTE box.
 
 ### `allow(requiredRole, role)`
 
-### `ifNotEmpty`
+### `ifNotEmpty(collection)`
