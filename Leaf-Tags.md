@@ -39,7 +39,6 @@ Creates an email type form input group.
 
 ### `form:passwordgroup(fieldsetNode, value, additionalClasses?, additionalAttribs?)`
 Creates a password type form input group.
-<hr>
 
 ![password group](https://user-images.githubusercontent.com/1977704/28882067-6754d04a-77aa-11e7-9d2b-9eb4c6740a63.png)
 
